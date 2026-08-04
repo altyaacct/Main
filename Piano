@@ -1991,7 +1991,7 @@ function playbuttonclicked()
             if songFound == false then
                 if song.var == true then
                     songscript = game:HttpGet(
-                        "https://cdn.jsdelivr.net/gh/hellohellohell012321/TALENTLESS@main/SONGS/" .. song.url,
+                        "https://cdn.jsdelivr.net/gh/altyaacct/Main@main/SONGS/" .. song.url,
                         true
                     )
                 songFound = true
